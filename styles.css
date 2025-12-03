@@ -1,0 +1,407 @@
+body {
+  font-family: monospace;
+  margin: 0px;
+  background-color: #35155d;
+  overflow-x: hidden;
+}
+
+.page1 {
+  height: 90vh;
+
+  text-align: left;
+  color: #c4d0ec;
+
+  padding: 200px 0px 0px 170px;
+  margin-top: -90px;
+
+}
+
+.page2 {
+  background-image: url("Screenshot 2023-08-13 203026.png");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: #35155d;
+  padding: 100px 0px 0px 100px;
+}
+
+.page3 {
+  background-image: url("Screenshot 2023-08-18 222010.png ");
+  background-size: contain;
+  height: 100vh;
+  padding: 100px 0px 20px 150px;
+
+  color: #c4d0ec;
+}
+
+.page4 {
+  background-color: #F9F9F9;
+  color: #35155d;
+  height: 100vh;
+  background-image: url("Screenshot 2023-08-13 203026.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 100px;
+  text-align: center;
+}
+
+.page5 {
+  background-color: #131313;
+  height: 100vh;
+
+  margin: -22px 0px -21px 0px;
+  color: white
+}
+
+.page1 h1 {
+  font-size: 85px;
+  line-height: 60px;
+  ;
+
+  ;
+
+}
+
+
+
+.page2 h1 {
+  font-size: 90px;
+  line-height: 10px;
+}
+
+.page3 h1 {
+  font-size: 70px;
+  line-height: 20px;
+  ;
+}
+
+.page3 h1:hover {
+
+  transition: opace 500ms ease-in;
+  opacity: 0.5;
+  ;
+  ;
+
+}
+
+.resume-btn {
+  display: block;
+  position: relative;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  padding: 15px 35px;
+  background-color: #c4d0ec;
+  color: #35155d;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 2px solid #c4d0ec;
+  z-index: 100;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.resume-btn:hover {
+  background-color: #35155d;
+  color: #c4d0ec;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(196, 208, 236, 0.4);
+}
+
+.page4 h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.page4 h2 {
+  font-size: 30px;
+  text-align: center;
+  line-height: 10px;
+}
+
+
+html {
+  scroll-snap-type: y mandatory;
+  scroll-behavior: auto
+}
+
+.scroll-area {
+  scroll-snap-align: start
+}
+
+.heroimg {
+  position: absolute;
+  z-index: -1;
+  bottom: -30px;
+  right: 30px;
+  height: 100%;
+  ;
+}
+
+.logo {
+  position: fixed;
+  top: 20px;
+  left: 30px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+  font-weight: bold;
+  color: #c4d0ec;
+  text-decoration: none;
+  mix-blend-mode: difference;
+  animation-duration: 1s;
+  animation-name: slide-left;
+  z-index: 1000;
+}
+
+.navbar {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1000;
+}
+
+.link,
+.link2,
+.link3,
+.link-projects {
+  position: relative;
+  top: auto;
+  left: auto;
+  right: auto;
+  font-weight: bold;
+  font-size: large;
+  color: #c4d0ec;
+  text-decoration: none;
+  mix-blend-mode: difference;
+  animation-duration: 1s;
+  animation-name: slide-left;
+}
+
+
+
+
+.header {
+  position: fixed;
+  height: 100px;
+  padding-top: 10px;
+
+  margin-left: 75px;
+  width: 90%;
+  border-width: 0px 0px 1px 0px;
+}
+
+
+
+
+.innovate {
+  width: 700px;
+  animation-name: slide-left;
+  animation-duration: 1s;
+
+}
+
+.elevate {
+  width: 700px;
+  margin-top: 100px;
+  margin-left: 650px;
+}
+
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 500ms ease-in;
+}
+
+.fade-in.appear {
+  opacity: 1;
+}
+
+
+.from-left {
+
+  -webkit-transform: translateX(-20%);
+  transform: translateX(-20%);
+}
+
+.from-right {
+
+  -webkit-transform: translateX(20%);
+  transform: translateX(20%);
+}
+
+.from-left,
+.from-right {
+
+
+  transition: opacity 300ms ease-in, transform 500ms ease-in,
+    -webkit-transform 500ms ease-in;
+  opacity: 0;
+}
+
+.from-left.appear,
+.from-right.appear {
+  -webkit-transform: translateX(0);
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.img2 {
+
+  z-index: -1;
+
+  ;
+}
+
+label {
+  font-size: large;
+  opacity: 0.5;
+}
+
+.inpt {
+  font-size: large;
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  background-color: inherit;
+  border-color: #CAC0D3;
+  position: relative;
+
+  left: -30px;
+  width: 300px;
+  padding-bottom: 10px;
+  margin-bottom: 70px;
+  margin-top: 100px;
+}
+
+.msginpt {
+  font-size: large;
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  background-color: inherit;
+  border-color: #CAC0D3;
+  position: relative;
+
+  left: -40px;
+  width: 750px;
+  padding-bottom: 10px;
+  margin-bottom: 50px;
+}
+
+
+.yourname {
+  position: relative;
+  top: -30px;
+  left: 60px
+}
+
+.youremail {
+  position: relative;
+  top: -30px;
+
+  left: 95px
+}
+
+.yourmsg {
+  position: relative;
+  top: -30px;
+
+  left: 80px
+}
+
+.submitbtn {
+  padding: 20px 150px 20px 150px;
+  color: #35155d;
+  border-color: #35155d;
+
+  border-width: 1px;
+  background-color: inherit;
+  font-size: large;
+}
+
+.submitbtn:hover {
+  background-color: #35155d;
+  color: white;
+}
+
+i {
+  margin-top: 50px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.page-projects {
+  background-color: #35155d;
+  min-height: 100vh;
+  padding: 100px 50px;
+  color: #c4d0ec;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-projects h1 {
+  font-size: 70px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.project-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(196, 208, 236, 0.2);
+  border-radius: 15px;
+  padding: 30px;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.project-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.project-desc {
+  font-size: 16px;
+  margin-bottom: 25px;
+  color: #c4d0ec;
+  line-height: 1.5;
+}
+
+.project-link {
+  text-decoration: none;
+  color: #35155d;
+  background-color: #c4d0ec;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: #fff;
+}
